@@ -23,7 +23,7 @@
 		<!-- This package is for the CPU runtime, but it brings a LOT of extra runtime files with it that I don't want. -->
 		<!--<PackageReference Include="Whisper.net.Runtime" Version="1.9.1"/>-->
 		<PackageReference Include="Whisper.net.Runtime.Cuda.Linux" Version="1.9.1"/>
-		<PackageReference Include="Whisper.net.Runtime.Cuda.Windows" Version="1.9.1"/>
+		<PackageReference Include="Whisper.net.Runtime.Cuda.Windows" Version="1.9.6"/>
 		<PackageReference Include="Whisper.net.Runtime.Vulkan" Version="1.9.1"/>
 	</ItemGroup>
 
